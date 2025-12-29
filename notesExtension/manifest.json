@@ -1,0 +1,10 @@
+{
+    "manifest_version" : 3,
+    "name" : "Quick notes app",
+    "description" : "An chrome extension to save notes while browsing and access it later on.",
+    "version" : "1.0",
+    "action": {
+        "default_popup" : "popup.html"
+    },
+    "permissions" : ["storage"]
+}
